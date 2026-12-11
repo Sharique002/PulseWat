@@ -2,6 +2,15 @@
 prometheus_data/
 grafana_data/
 
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
 # OS
 .DS_Store
 Thumbs.db
